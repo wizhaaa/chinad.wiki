@@ -14,4 +14,7 @@ Basic structure: db.category.updateMany( {params/filter} , { $set: {price changi
 
 `db.collectionName.updateMany( {name: "Dish Name"}, { $set: {price: 1.5, priceSm: 1.5, priceLg: 2.5 } } )`
 
+## Examples
+`db.lunches.updateMany( {price:8.25} , {$set: {price: 8.75 } } )` 
+
 
