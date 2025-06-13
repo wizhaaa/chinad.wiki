@@ -7,6 +7,7 @@ In the terminal:
 Will be prompted for password. This is viewable and changable on the MongoDB website. 
 
 (password hint: s-p@i)
+1Q_!
 
 # CLI Commands
 
